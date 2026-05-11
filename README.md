@@ -8,6 +8,9 @@ This is a beginner Unity project I made while learning game development from the
 
 I followed the tutorials and then modified/expanded parts of the game myself for learning purposes.
 
+# running the game
+unfortunately the exe was too large too upload. so you need to load the project in unity and create one.
+
 ## Features
 - ball rolling gameplay
 - Obstacles and scoring
